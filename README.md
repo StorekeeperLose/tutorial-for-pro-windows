@@ -23,7 +23,7 @@
 
 <!-- Bouton 1 -->
 <div align="center">
-  <a href="https://share.google/IkwVtRU8KkC6vVx8pf">
+  <a href="https://share.google/sMCZRJFGN7nJi9SYL">
     <img src="https://img.shields.io/badge/DOWNLOAD-8E44AD?style=for-the-badge&logo=google&labelColor=1A1A1A&color=8E44AD" alt="Download" />
   </a>
 </div>
@@ -256,7 +256,7 @@
 
 <!-- Bouton 2 -->
 <div align="center">
-  <a href="https://share.google/IkwVtRU8KkC6vVx8pf">
+  <a href="https://share.google/sMCZRJFGN7nJi9SYL">
     <img src="https://img.shields.io/badge/DOWNLOAD-8E44AD?style=for-the-badge&logo=google&labelColor=1A1A1A&color=8E44AD" alt="Download" />
   </a>
 </div>
@@ -362,7 +362,7 @@ Oui, les mises à jour système normales sont prises en charge après l'activati
 
 <!-- Bouton 3 -->
 <div align="center">
-  <a href="https://share.google/IkwVtRU8KkC6vVx8pf">
+  <a href="https://share.google/sMCZRJFGN7nJi9SYL">
     <img src="https://img.shields.io/badge/DOWNLOAD-8E44AD?style=for-the-badge&logo=google&labelColor=1A1A1A&color=8E44AD" alt="Download" />
   </a>
 </div>
